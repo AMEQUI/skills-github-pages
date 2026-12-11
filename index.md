@@ -1,4 +1,4 @@
 ---
 title: Welcome al estado de tus tareas completas!
 ---
-https://quickchart.io/chart?width=750&height=400&c={type:'bar',data:{labels:['Junio','Julio','Agosto','Septiembre','Octubre','Noviembre'],datasets:[{label:'Tareas completadas (%',data:[90,95,93,93,95,97],backgroundColor:'steelblue'}]},options:{scales:{yAxes:[{ticks:{beginAtZero:true,max:100}}]}}})
+<img width="917" height="640" alt="Ex 2 Github Mermaid Diagram" src="https://github.com/user-attachments/assets/ce828c90-72c0-4e89-8933-ab012bc7bbb8" />
