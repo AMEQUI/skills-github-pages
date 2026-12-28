@@ -3,4 +3,5 @@ theme: minima
 title: AMEQUI's Personal Blog
 description: Testing stuff
 author: AMEQUI
+tz: America/Argentina/Buenos_Aires
 ---
